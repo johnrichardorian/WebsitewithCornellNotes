@@ -1,9 +1,5 @@
 function saveData() {
-    // Prompt for password
-    var password = prompt('Enter password:');
-    
-    // Check if the password is correct
-    if (password === 'admin') {
+        //SAVE XML
         var title = document.querySelector('.notetitle').innerText;
         var keyword = document.querySelector('.notekeyword').innerText;
         var content = document.querySelector('.notecontent').innerText;
@@ -25,8 +21,4 @@ function saveData() {
         .then(response => response.text())
         .then(data => console.log(data))
         .catch(error => console.error('Error:', error));
-    } else {
-        // Do nothing or handle the case where the password is incorrect
-        alert('Incorrect password. Data not saved.');
-    }
 }
